@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc">
+  <title id="title">Holiday Budget Planner — Holiday Road Map</title>
+  <desc id="desc">A printable Holiday Road Map planner page.</desc>
+  <rect width="816" height="1056" fill="#FFF8EC"/>
+  <rect x="36" y="36" width="744" height="984" rx="28" fill="#F3E3C3" opacity="0.74"/>
+  <path d="M80 116 C 188 64, 295 166, 410 112 S 628 80, 724 132" fill="none" stroke="#D8A642" stroke-width="5" stroke-dasharray="14 16" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="84" cy="116" r="14" fill="#9E2A2B"/>
+  <circle cx="84" cy="116" r="5" fill="#FFF8EC"/>
+  <path d="M718 112 l8 18 20 2 -15 13 5 20 -18 -10 -17 10 4 -20 -15 -13 20 -2z" fill="#D8A642"/>
+  <text x="72" y="88" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#173F35" letter-spacing="2">HOLIDAY ROAD MAP</text>
+  <text x="72" y="170" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#173F35">Holiday Budget Planner</text>
+  <text x="72" y="210" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Plan the seasonal spend before the last-minute extras pile up.</text>
+  <line x1="72" y1="238" x2="744" y2="238" stroke="#173F35" stroke-width="2" opacity="0.35"/>
+  
+  <text x="72" y="288" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9E2A2B" letter-spacing="1.4">SEASON SPEND</text>
+  <rect x="72" y="314" width="672" height="560" rx="18" fill="#FFF8EC" stroke="#173F35" opacity="0.95"/>
+  <text x="104" y="356" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#173F35">Category</text><text x="448" y="356" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#173F35">Planned</text><text x="600" y="356" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#173F35">Actual</text>
+  <text x="104" y="394" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Gifts</text><line x1="104" y1="408" x2="392" y2="408" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="394" x2="552" y2="394" stroke="#6F7972"/><line x1="600" y1="394" x2="704" y2="394" stroke="#6F7972"/>
+  <text x="104" y="448" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Stocking stuffers</text><line x1="104" y1="462" x2="392" y2="462" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="448" x2="552" y2="448" stroke="#6F7972"/><line x1="600" y1="448" x2="704" y2="448" stroke="#6F7972"/>
+  <text x="104" y="502" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Wrapping / cards</text><line x1="104" y1="516" x2="392" y2="516" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="502" x2="552" y2="502" stroke="#6F7972"/><line x1="600" y1="502" x2="704" y2="502" stroke="#6F7972"/>
+  <text x="104" y="556" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Meals / hosting</text><line x1="104" y1="570" x2="392" y2="570" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="556" x2="552" y2="556" stroke="#6F7972"/><line x1="600" y1="556" x2="704" y2="556" stroke="#6F7972"/>
+  <text x="104" y="610" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Travel</text><line x1="104" y1="624" x2="392" y2="624" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="610" x2="552" y2="610" stroke="#6F7972"/><line x1="600" y1="610" x2="704" y2="610" stroke="#6F7972"/>
+  <text x="104" y="664" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Decor</text><line x1="104" y1="678" x2="392" y2="678" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="664" x2="552" y2="664" stroke="#6F7972"/><line x1="600" y1="664" x2="704" y2="664" stroke="#6F7972"/>
+  <text x="104" y="718" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Shipping</text><line x1="104" y1="732" x2="392" y2="732" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="718" x2="552" y2="718" stroke="#6F7972"/><line x1="600" y1="718" x2="704" y2="718" stroke="#6F7972"/>
+  <text x="104" y="772" font-family="Arial, sans-serif" font-size="17" fill="#24312D">Last-minute extras</text><line x1="104" y1="786" x2="392" y2="786" stroke="#6F7972" opacity="0.45"/><line x1="448" y1="772" x2="552" y2="772" stroke="#6F7972"/><line x1="600" y1="772" x2="704" y2="772" stroke="#6F7972"/>
+  <rect x="72" y="904" width="672" height="48" rx="16" fill="#173F35"/><text x="104" y="935" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFF8EC">Total route:</text><line x1="230" y1="935" x2="704" y2="935" stroke="#D8A642" stroke-width="2"/>
+  <text x="72" y="990" font-family="Arial, sans-serif" font-size="14" fill="#6F7972">Plan the season. Find the gifts. Enjoy the road.</text>
+  <text x="744" y="990" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#6F7972">Less stressful. More joyful.</text>
+</svg>

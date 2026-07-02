@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="1056" viewBox="0 0 816 1056" role="img" aria-labelledby="title desc">
+  <title id="title">Gift Tracker — Holiday Road Map</title>
+  <desc id="desc">A printable Holiday Road Map planner page.</desc>
+  <rect width="816" height="1056" fill="#FFF8EC"/>
+  <rect x="36" y="36" width="744" height="984" rx="28" fill="#F3E3C3" opacity="0.74"/>
+  <path d="M80 116 C 188 64, 295 166, 410 112 S 628 80, 724 132" fill="none" stroke="#D8A642" stroke-width="5" stroke-dasharray="14 16" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="84" cy="116" r="14" fill="#9E2A2B"/>
+  <circle cx="84" cy="116" r="5" fill="#FFF8EC"/>
+  <path d="M718 112 l8 18 20 2 -15 13 5 20 -18 -10 -17 10 4 -20 -15 -13 20 -2z" fill="#D8A642"/>
+  <text x="72" y="88" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#173F35" letter-spacing="2">HOLIDAY ROAD MAP</text>
+  <text x="72" y="170" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#173F35">Gift Tracker</text>
+  <text x="72" y="210" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Keep ideas, orders, wrapping, and thank-you notes on one calm page.</text>
+  <line x1="72" y1="238" x2="744" y2="238" stroke="#173F35" stroke-width="2" opacity="0.35"/>
+  
+  <text x="72" y="288" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9E2A2B" letter-spacing="1.4">RECIPIENT ROUTE</text>
+  <rect x="72" y="310" width="672" height="94" rx="18" fill="#FFF8EC" stroke="#173F35" opacity="0.95"/>
+  <text x="96" y="346" font-family="Arial, sans-serif" font-size="16" fill="#24312D">Recipient:</text><line x1="188" y1="346" x2="410" y2="346" stroke="#6F7972"/>
+  <text x="442" y="346" font-family="Arial, sans-serif" font-size="16" fill="#24312D">Budget:</text><line x1="506" y1="346" x2="708" y2="346" stroke="#6F7972"/>
+  <text x="96" y="382" font-family="Arial, sans-serif" font-size="16" fill="#24312D">Gift message:</text><line x1="206" y1="382" x2="708" y2="382" stroke="#6F7972"/>
+  <rect x="78" y="452" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="472" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Idea found</text>
+  <line x1="320" y1="472" x2="728" y2="472" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="510" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="530" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Ordered / purchased</text>
+  <line x1="320" y1="530" x2="728" y2="530" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="568" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="588" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Arrived</text>
+  <line x1="320" y1="588" x2="728" y2="588" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="626" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="646" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Wrapped</text>
+  <line x1="320" y1="646" x2="728" y2="646" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="684" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="704" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Card written</text>
+  <line x1="320" y1="704" x2="728" y2="704" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="742" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="762" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Delivered / given</text>
+  <line x1="320" y1="762" x2="728" y2="762" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="800" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="820" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Thank-you note needed?</text>
+  <line x1="320" y1="820" x2="728" y2="820" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+  <rect x="78" y="858" width="28" height="28" rx="5" fill="none" stroke="#173F35" stroke-width="2"/>
+  <text x="122" y="878" font-family="Arial, sans-serif" font-size="18" fill="#24312D">Next-year note</text>
+  <line x1="320" y1="878" x2="728" y2="878" stroke="#6F7972" stroke-width="1.4" opacity="0.55"/>
+
+  <text x="72" y="990" font-family="Arial, sans-serif" font-size="14" fill="#6F7972">Plan the season. Find the gifts. Enjoy the road.</text>
+  <text x="744" y="990" text-anchor="end" font-family="Arial, sans-serif" font-size="14" fill="#6F7972">Less stressful. More joyful.</text>
+</svg>
